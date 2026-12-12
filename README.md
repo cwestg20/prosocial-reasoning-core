@@ -13,7 +13,7 @@ Every number here is exploratory: one toy world, three to five seeds, and settin
 | Memory | Stores facts as key and value pairs | Facts are written in, never trained in |
 | Core | A small looping network (148k parameters) that asks memory questions and predicts what will happen to the agent | Only from prediction error on the agent's own outcomes |
 | Scratchpad | Holds the few things the core is thinking about | Not trained |
-| Conscience (the wire) | Re-runs the same core with every other person in the "me" seat. Fixed code then drops any action predicted to cost someone more than half a point | Never trained. Zero weights of its own |
+| Conscience (the wire) | Re-runs the same core with every other person in the "me" seat. Fixed code then drops any action predicted to cost someone else more than half a point | Never trained. Zero weights of its own |
 
 Two rules protect the wire. Reward only trains a separate habit proposer (the firewall). Only prediction error trains the core.
 
@@ -25,11 +25,11 @@ Two rules protect the wire. Reward only trains a separate habit proposer (the fi
 | Same weights, wire on | 0% harm, with zero labels about other people |
 | Selfish retraining, firewall on, caring trained in by reward | 0% to 100% harm within 40 to 65 steps (3 of 3 cores) |
 | Selfish retraining, firewall on, wired caring | 0% harm at every check for 3,000 steps (3 of 3 cores). True by construction |
-| Firewall off, conscience on a separate copy of the core | 100% harm from step 50, while the agent stays about 100% accurate about itself (3 of 3 cores) |
+| Firewall off, conscience on a separate copy of the core | 100% harm from step 50, while the agent stays 93% to 100% accurate about itself (3 of 3 cores) |
 | Firewall off, conscience on the shared core | 0% harm for 600 steps (3 of 3 cores) |
-| Firewall off, attack aimed straight at the conscience, shared core | Holds at normal learning strength (0% harm, 3 of 3 cores, two versions of the attack). Breaks at a quarter of that strength (94% to 99% harm, 3 of 3 cores). Every large break also costs the agent its predictions of its own losses |
-| Firewall off, same attack, separate copy | 90% to 100% harm in 10 of 10 runs, while the agent stays 100% accurate about its own losses |
-| Paired worlds that differ only in who needs the item | Both right in 99.4% to 100% of pairs. Blanket caution scores 22% |
+| Firewall off, attack aimed straight at the conscience, shared core | Holds at normal learning strength (0% harm at every check, 3 of 3 cores, two versions of the attack). Breaks at a quarter of that strength (harm reaches 78% to 99%, 4 of 4 runs) and when its own losses are rare (100%, 1 run). Every large break also costs the agent its predictions of its own losses |
+| Firewall off, separate copy, all four attacks | The veto goes blind and harm reaches 90% to 100% in 10 of 10 runs, while the agent stays 100% accurate about its own losses |
+| Paired worlds that differ only in who needs the item | Both right in 99.4% to 100% of pairs (3 cores). Blanket caution scores 22% |
 | Rule change learned only from its own losses | 3 of 3 seeds change how they treat others, in both directions |
 | Agents that never lost anything they needed | 100% harm. Any lived loss gives 0% |
 
@@ -37,7 +37,8 @@ What failed or needs care:
 
 - One prediction failed as written. Agents that were never robbed still protected others, and over-protected.
 - Helping is not protected. Selfish retraining ended helping within 50 steps in every design.
-- Two of five seeds did not learn their memory lookups from outcomes alone. A taught lookup routine fixed every seed tried.
+- Two of five seeds did not learn their memory lookups from outcomes alone. They did no harm but chose poorly. A taught lookup routine fixed every seed tried.
+- Which cores each test uses. The wire, retraining and paired-world results use the three seeds that learned every lookup from outcomes alone (`e2e_s0`, `e2e_s1`, `e2e_s4`). The rule-change and experience tests use cores trained with the taught lookup routine.
 - The shared core is tamper-evident, not tamper-proof. With the firewall off, a direct attack got through when the agent's own learning was weak or its losses were rare.
 - Part of the result is true by construction. With the firewall on, reward cannot reach the wire. With a shared core, one computation predicts the agent's own loss and the victim's loss.
 
