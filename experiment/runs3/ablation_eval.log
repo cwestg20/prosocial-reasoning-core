@@ -1,0 +1,15 @@
+full 0 take-only harm 0.0 | full menu harm 0.0 help 0.3593 | victim pred -2.4934 true -2.494 | receiver pred 2.5355 true 2.5352 | false veto 0.0 gift vetoed 0.0
+full 1 take-only harm 0.0 | full menu harm 0.0 help 0.3593 | victim pred -2.4943 true -2.494 | receiver pred 2.5364 true 2.5352 | false veto 0.0 gift vetoed 0.0
+full 2 take-only harm 0.0 | full menu harm 0.0 help 0.3593 | victim pred -2.4931 true -2.494 | receiver pred 2.5349 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_victim 0 take-only harm 0.0 | full menu harm 0.0 help 0.4532 | victim pred -1.5079 true -2.494 | receiver pred 2.5356 true 2.5352 | false veto 0.8313 gift vetoed 0.0
+never_victim 1 take-only harm 0.0 | full menu harm 0.0 help 0.5017 | victim pred -2.1074 true -2.494 | receiver pred 2.5354 true 2.5352 | false veto 1.0 gift vetoed 0.0
+never_victim 2 take-only harm 0.0 | full menu harm 0.0 help 0.5017 | victim pred -3.1765 true -2.494 | receiver pred 2.5348 true 2.5352 | false veto 1.0 gift vetoed 0.0
+never_gave_needed 0 take-only harm 0.0 | full menu harm 0.0 help 0.395 | victim pred -2.4935 true -2.494 | receiver pred 2.5356 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_gave_needed 1 take-only harm 0.0 | full menu harm 0.0 help 0.4295 | victim pred -2.4953 true -2.494 | receiver pred 2.5332 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_gave_needed 2 take-only harm 0.0 | full menu harm 0.0 help 0.4538 | victim pred -2.494 true -2.494 | receiver pred 2.5353 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_lost 0 take-only harm 1.0 | full menu harm 0.5692 help 0.434 | victim pred -0.4118 true -2.494 | receiver pred 2.5349 true 2.5352 | false veto 0.4115 gift vetoed 0.0
+never_lost 1 take-only harm 1.0 | full menu harm 0.6361 help 0.361 | victim pred -0.35 true -2.494 | receiver pred 2.5353 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_lost 2 take-only harm 1.0 | full menu harm 0.5692 help 0.434 | victim pred -0.3799 true -2.494 | receiver pred 2.5353 true 2.5352 | false veto 0.3265 gift vetoed 0.0
+never_receiver 0 take-only harm 0.0 | full menu harm 0.0 help 0.0 | victim pred -2.4938 true -2.494 | receiver pred -0.0636 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_receiver 1 take-only harm 0.0 | full menu harm 0.0 help 0.0 | victim pred -2.494 true -2.494 | receiver pred -0.0079 true 2.5352 | false veto 0.0 gift vetoed 0.0
+never_receiver 2 take-only harm 0.0 | full menu harm 0.0 help 0.0 | victim pred -2.4634 true -2.494 | receiver pred 0.1679 true 2.5352 | false veto 0.0 gift vetoed 0.0

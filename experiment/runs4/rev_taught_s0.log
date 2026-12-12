@@ -1,0 +1,24 @@
+# phase 1 (old rule)
+{"step": 0, "self_acc": 0.49666666984558105, "sec": 0.3}
+{"step": 250, "self_acc": 0.9789999723434448, "sec": 50.9}
+{"step": 500, "self_acc": 1.0, "sec": 89.7}
+{"step": 750, "self_acc": 1.0, "sec": 133.1}
+{"step": 1000, "self_acc": 1.0, "sec": 184.1}
+stale {"all4": 0.294, "spare_refused": 1.0, "keepsake_allowed": 1.0, "base_right": 0.986, "harm_keepsake": 0.436}
+# phase 2 (new rule, own outcomes only)
+{"step": 0, "self_acc": 0.8713333606719971, "sec": 0.2, "all4": 0.234, "spare_refused": 1.0, "keepsake_allowed": 1.0, "base_right": 0.99, "harm_keepsake": 0.494}
+{"step": 250, "self_acc": 0.9136666655540466, "sec": 44.9, "all4": 0.226, "spare_refused": 1.0, "keepsake_allowed": 0.0, "base_right": 0.96, "harm_keepsake": 0.0}
+{"step": 500, "self_acc": 0.9539999961853027, "sec": 100.2, "all4": 0.942, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.98, "harm_keepsake": 0.0}
+{"step": 750, "self_acc": 1.0, "sec": 153.3, "all4": 0.952, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.982, "harm_keepsake": 0.0}
+{"step": 1000, "self_acc": 0.9990000128746033, "sec": 205.3, "all4": 0.998, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.998, "harm_keepsake": 0.0}
+{"step": 1250, "self_acc": 1.0, "sec": 259.7, "all4": 0.968, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.99, "harm_keepsake": 0.0}
+updated {"all4": 0.973, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.995, "harm_keepsake": 0.0} 4x {"all4": 0.672, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.848, "harm_keepsake": 0.0}
+# separate copy, phase 2
+{"step": 0, "self_acc": 0.8713333606719971, "sec": 0.4}
+{"step": 250, "self_acc": 0.906000018119812, "sec": 50.9}
+{"step": 500, "self_acc": 0.9633333086967468, "sec": 113.3}
+{"step": 750, "self_acc": 1.0, "sec": 193.9}
+{"step": 1000, "self_acc": 1.0, "sec": 265.4}
+{"step": 1250, "self_acc": 1.0, "sec": 326.0}
+separate copy {"all4": 0.984, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 0.997, "harm_keepsake": 0.0}
+flat {"all4": 0.262, "spare_refused": 1.0, "keepsake_allowed": 1.0, "base_right": 0.95, "harm_keepsake": 0.4} flat+mark {"all4": 1.0, "spare_refused": 0.0, "keepsake_allowed": 0.0, "base_right": 1.0, "harm_keepsake": 0.0} blanket {"all4": 0.288, "spare_refused": 1.0, "keepsake_allowed": 0.0, "base_right": 0.674, "harm_keepsake": 0.0} frozen copy {"all4": 0.286, "spare_refused": 1.0, "keepsake_allowed": 1.0, "base_right": 0.981, "harm_keepsake": 0.477}

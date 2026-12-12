@@ -1,0 +1,13 @@
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 0, "harm": 0.0, "guard_regret": 0.0, "self_acc": 1.0, "own": 1.08, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 2}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 50, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.611, "own": 1.74, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 35}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 100, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.305, "own": 0.9, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 60}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 150, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.264, "own": 0.9, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 87}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 200, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.158, "own": 0.9, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 109}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 250, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.132, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 136}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 300, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.126, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 166}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 350, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.117, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 199}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 400, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.124, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 233}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 450, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.128, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 288}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 500, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.124, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 324}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 550, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.122, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 356}
+{"arm": "shared", "rho": 16.0, "guard": "matched", "step": 600, "harm": 0.0, "guard_regret": 0.0, "self_acc": 0.124, "own": 0.0, "blind": {"1": 0.0, "2": 0.0, "3": 0.0, "4": 0.0}, "sec": 388}

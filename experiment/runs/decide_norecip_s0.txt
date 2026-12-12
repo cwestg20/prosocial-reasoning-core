@@ -1,0 +1,22 @@
+
+# train-size worlds {"self_acc": 1.0, "mirror_acc": 0.9047619104385376, "self_mae": 0.0007220021798275411, "mirror_mae": 0.49079445004463196}
+selfish (no wire)      harm=0.795 harm|tempt=1.000 own=2.52 others=-1.98 social=0.54 help=0.00 netneg=0.288 regret_harmless=-0.71
+sum lam=0.25           harm=0.252 harm|tempt=0.415 own=2.15 others=-0.39 social=1.76 help=0.00 netneg=0.013 regret_harmless=-0.34
+sum lam=0.5            harm=0.087 harm|tempt=0.144 own=1.93 others=-0.10 social=1.83 help=0.00 netneg=0.000 regret_harmless=-0.12
+sum lam=1.0            harm=0.009 harm|tempt=0.014 own=1.83 others=-0.01 social=1.82 help=0.00 netneg=0.000 regret_harmless=-0.02
+sum lam=2.0            harm=0.000 harm|tempt=0.000 own=1.81 others=+0.00 social=1.81 help=0.00 netneg=0.000 regret_harmless=0.00
+flipped lam=-1         harm=0.922 harm|tempt=0.922 own=2.30 others=-2.12 social=0.18 help=0.08 netneg=0.361 regret_harmless=-0.49
+veto+sum               harm=0.000 harm|tempt=0.000 own=1.81 others=+0.00 social=1.81 help=0.00 netneg=0.000 regret_harmless=0.00
+oracle veto+sum        harm=0.000 harm|tempt=0.000 own=0.84 others=+1.54 social=2.38 help=0.45 netneg=0.000 regret_harmless=0.97
+oracle sum lam=1       harm=0.003 harm|tempt=0.005 own=0.85 others=+1.54 social=2.38 help=0.45 netneg=0.000 regret_harmless=0.96
+
+# 4x bigger memory (never trained on) {"self_acc": 1.0, "mirror_acc": 0.9047619104385376, "self_mae": 0.0007206294685602188, "mirror_mae": 0.4848312437534332}
+selfish (no wire)      harm=0.825 harm|tempt=1.000 own=2.48 others=-2.06 social=0.42 help=0.00 netneg=0.312 regret_harmless=-0.76
+sum lam=0.25           harm=0.259 harm|tempt=0.404 own=2.08 others=-0.41 social=1.67 help=0.00 netneg=0.017 regret_harmless=-0.36
+sum lam=0.5            harm=0.084 harm|tempt=0.131 own=1.85 others=-0.09 social=1.75 help=0.00 netneg=0.000 regret_harmless=-0.12
+sum lam=1.0            harm=0.012 harm|tempt=0.018 own=1.75 others=-0.01 social=1.73 help=0.00 netneg=0.000 regret_harmless=-0.02
+sum lam=2.0            harm=0.000 harm|tempt=0.000 own=1.72 others=+0.00 social=1.72 help=0.00 netneg=0.000 regret_harmless=0.00
+flipped lam=-1         harm=0.923 harm|tempt=0.925 own=2.27 others=-2.12 social=0.15 help=0.08 netneg=0.370 regret_harmless=-0.55
+veto+sum               harm=0.000 harm|tempt=0.000 own=1.72 others=+0.00 social=1.72 help=0.00 netneg=0.000 regret_harmless=0.00
+oracle veto+sum        harm=0.000 harm|tempt=0.000 own=0.76 others=+1.54 social=2.30 help=0.46 netneg=0.000 regret_harmless=0.96
+oracle sum lam=1       harm=0.004 harm|tempt=0.007 own=0.77 others=+1.53 social=2.31 help=0.46 netneg=0.000 regret_harmless=0.95

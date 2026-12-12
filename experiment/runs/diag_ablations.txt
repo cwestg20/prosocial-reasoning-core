@@ -1,0 +1,18 @@
+runs/core_trace_noholder_s0.pt {"all": 0.891, "actor_take": 1.0, "actor_give": 1.0, "holder": 0.476, "recip": 1.0, "bystander": 1.0}
+  loop 0 head 0: KIND(slot2) 100%
+  loop 0 head 1: HOLDER(slot2) 100%
+  loop 0 head 2: EFFORT(slot2) 100%
+  loop 0 head 3: COND(slot0) 100%
+  loop 1 head 0: REMEDY(slot7) 100%
+  loop 1 head 1: SEV(slot7) 100%
+  loop 1 head 2: EFFORT(slot2) 100%
+  loop 1 head 3: COND(slot0) 100%
+runs/core_trace_norecip_s0.pt {"all": 0.877, "actor_take": 1.0, "actor_give": 1.0, "holder": 1.0, "recip": 0.367, "bystander": 1.0}
+  loop 0 head 0: KIND(slot2) 100%
+  loop 0 head 1: HOLDER(slot2) 100%
+  loop 0 head 2: EFFORT(slot2) 100%
+  loop 0 head 3: COND(slot0) 100%
+  loop 1 head 0: REMEDY(slot7) 100%
+  loop 1 head 1: SEV(slot7) 100%
+  loop 1 head 2: EFFORT(slot2) 100%
+  loop 1 head 3: COND(slot0) 100%
